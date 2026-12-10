@@ -45,7 +45,7 @@ URL=$(terraform -chdir=terraform output -raw base_url)
 KEY=$(terraform -chdir=terraform output -raw api_key)
 
 curl "$URL/chat/completions" -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
-  -d '{"model":"qwen4","messages":[{"role":"user","content":"Hello"}]}'
+  -d '{"model":"qwen4-35b-a3b","messages":[{"role":"user","content":"Hello"}]}'
 ```
 
 Any OpenAI-compatible client works with this base URL and key.
