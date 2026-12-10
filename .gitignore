@@ -1,4 +1,7 @@
 .terraform/
 *.tfstate
 *.tfstate.*
-*.tfvars
+terraform/.profile
+# Local overrides may hold secrets. Profiles in profiles/ are shared.
+*.auto.tfvars
+terraform/*.tfvars
